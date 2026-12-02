@@ -1,0 +1,20 @@
+{
+  "name": "Elysium Kinetiq",
+  "chainId": 99901,
+  "chainIdHex": "0x1863d",
+  "nativeCurrency": {
+    "name": "HYPE",
+    "symbol": "HYPE",
+    "decimals": 18
+  },
+  "activation": "project-token-network",
+  "stockTokens": [],
+  "vaultAddress": null,
+  "basketRouterAddress": null,
+  "quoteProvider": null,
+  "note": "Project token on Elysium; the existing basket contracts, data and execution stay on their original chain.",
+  "basketChainId": 4663,
+  "basketMigration": false,
+  "launchpad": "Montra",
+  "launchUrl": "https://montramarkets.xyz/launch"
+}

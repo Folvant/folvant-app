@@ -1,0 +1,37 @@
+node_modules
+dist/
+.generated/
+.local/
+.openai/
+.env
+.env.*
+!.env.example
+*.log
+*.sqlite*
+*.db
+web/*.bundle.js
+web/chain/
+.DS_Store
+artifacts/
+node_modules/
+live-research/
+.cache/
+.vercel/
+
+executor-keystore.json
+execution-journal.json
+.vercel
+.env*
+
+# FOLVANT runtime state
+/data/
+/uploads/
+!.env.example
+
+# Local package/deployment output
+*.zip
+*.bundle
+release-integrity.json
+*.pem
+*.key
+coverage/

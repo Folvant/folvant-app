@@ -1,0 +1,10 @@
+{
+  "project": "folvant",
+  "version": "1.0.12",
+  "appDirectory": "folvant-mvp",
+  "nodeMajor": 24,
+  "updaterSchema": 1,
+  "port": 3140,
+  "process": "folvant",
+  "migration": "Additive SQLite migrations are applied at server startup; backup includes the pre-update database."
+}
